@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Naeem Ahmed.">
+  <title>Contact | Naeem Ahmed</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a class="brand" href="index.html">NA<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a class="nav-contact active" href="contact.html">Contact <span>↗</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container page-main">
+    <section class="page-intro">
+      <p class="eyebrow">HAVE A QUESTION?</p>
+      <h1>Let's start a <span>conversation.</span></h1>
+      <p>Use the form below to send a message or share your interests.</p>
+    </section>
+
+    <section class="contact-layout">
+      <aside class="contact-aside">
+        <p class="eyebrow">GET IN TOUCH</p>
+        <h2>I'm always open to learning and connecting.</h2>
+        <p class="muted">Feel free to reach out about projects, collaboration, or technology.</p>
+        <div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL</small><p>naeemahmed1073@gmail.com</p></div></div>
+        <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>LOCATION</small><p>Sylhet, Bangladesh</p></div></div>
+        <p class="small-note">Replace the sample email with your real contact email before publishing.</p>
+      </aside>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-heading"><p class="eyebrow">CONTACT FORM</p><h2>Send a message</h2></div>
+        <div class="form-row">
+          <div class="form-group"><label for="name">Your name</label><input type="text" id="name" name="name" placeholder="Enter your name" required></div>
+          <div class="form-group"><label for="email">Email address</label><input type="email" id="email" name="email" placeholder="name@example.com" required></div>
+        </div>
+        <div class="form-group"><label for="message">Message / feedback</label><textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea></div>
+        <fieldset class="form-group"><legend>I'm interested in</legend><div class="choice-row"><label class="choice"><input type="checkbox" name="interest" value="Web Design"> Web Design</label><label class="choice"><input type="checkbox" name="interest" value="Programming"> Programming</label><label class="choice"><input type="checkbox" name="interest" value="Database"> Database</label></div></fieldset>
+        <fieldset class="form-group"><legend>Preferred contact method</legend><div class="choice-row"><label class="choice"><input type="radio" name="contactMethod" value="Email" required> Email</label><label class="choice"><input type="radio" name="contactMethod" value="Phone"> Phone</label></div></fieldset>
+        <div class="form-group"><label for="department">Department / course</label><select id="department" name="department" required><option value="">Choose an option</option><option value="CSE">Computer Science & Engineering (CSE)</option><option value="EEE">Electrical & Electronic Engineering (EEE)</option><option value="BBA">Business Administration (BBA)</option><option value="Other">Other</option></select></div>
+        <div class="form-actions"><button class="button button-primary" type="submit">Submit message <span>↗</span></button><button class="button button-outline" type="reset">Reset form</button><button class="alert-button" type="button" id="alertButton">Alert</button></div>
+        <p class="form-note" id="formNote" aria-live="polite">Demo form: submission displays a confirmation in this browser; it does not send email to a server.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="index.html">NA<span>.</span></a><p>Designed & built by Naeem Ahmed</p><p>© 2026 Naeem Ahmed. All rights reserved.</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
